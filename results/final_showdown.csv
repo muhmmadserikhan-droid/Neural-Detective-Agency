@@ -1,0 +1,4 @@
+Brain,Token accuracy,Exact match,Parameters,Train time (s)
+"ANN (MLP, one-hot)",1.0,0.9998,"107,088",17.2
+RNN (BiLSTM),1.0,1.0,"151,114",38.0
+Transformer (Case 3),1.0,1.0,"68,234",71.5

@@ -1,0 +1,5 @@
+Experiment,Token accuracy,Exact match,My prediction (before running)
+"Baseline (4 heads, positional encoding)",1.0,1.0,-
+A: no positional encoding,0.2994,0.0,"Without positional encoding every output position sees the same set of inputs, so accuracy should drop sharply to roughly ...%"
+B: 1 attention head,1.0,1.0,With one head accuracy should drop slightly / stay similar because ...
+"C: trained on L=8, tested on L=16",0.2452,0.0,"Trained on L=8 and tested on L=16, accuracy should break because ..."

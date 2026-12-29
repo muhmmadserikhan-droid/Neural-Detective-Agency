@@ -1,0 +1,11 @@
+Exp #,The ONE thing I changed,My prediction (before running),Val. accuracy,Params,Verdict: was I right? Why?
+1,"Baseline: ReLU, [96,64], Adam 1e-3",About 88% validation accuracy; this is my reference point.,89.55%,"82,218",<<write verdict>>
+2,Activation: ReLU -> LeakyReLU,About the same as ReLU (within 0.3%): both avoid dead gradients in a small net.,89.88%,"82,218",<<write verdict>>
+3,Activation: ReLU -> GELU,"Equal or slightly better than ReLU, because GELU is smoother.",89.70%,"82,218",<<write verdict>>
+4,Optimizer: Adam -> SGD (lr 0.05),Clearly lower (84-86%): plain SGD learns slower than Adam in 20 epochs.,88.03%,"82,218",<<write verdict>>
+5,Optimizer: Adam -> RMSprop,Similar to Adam but a bit noisier.,89.53%,"82,218",<<write verdict>>
+6,Learning rate: 1e-3 -> 1e-2 (Adam),Worse and noisier: Adam steps of 1e-2 are too large for this network.,88.70%,"82,218",<<write verdict>>
+7,Dropout: 0 -> 0.3,Lower training accuracy and a smaller train/val gap; validation about the same or slightly lower.,89.08%,"82,218",<<write verdict>>
+8,L2 weight decay: 0 -> 1e-4,"Tiny effect (+/-0.2%), since the network is small and barely overfits.",89.75%,"82,218",<<write verdict>>
+9,"Width: [96,64] -> [112,64]",Slightly better (+0.2%) because of more capacity.,89.58%,"95,802",<<write verdict>>
+10,"Depth: [96,64] -> [96,64,32]",About the same: an extra small layer adds little.,89.65%,"83,978",<<write verdict>>
